@@ -535,6 +535,12 @@ def validate_all(
                 raise SystemExit(f"Education {eid}: missing '{key}'")
         if e.get("detail") and "detail_label" not in e:
             raise SystemExit(f"Education {eid}: detail requires detail_label")
+        if "start_year" in e:
+            sy, y = e["start_year"], e["year"]
+            if not isinstance(sy, int) or isinstance(sy, bool):
+                raise SystemExit(f"Education {eid}: start_year must be an integer")
+            if not isinstance(y, int) or sy > y:
+                raise SystemExit(f"Education {eid}: start_year ({sy}) must be <= year ({y})")
 
     # career
     car_ids = set()

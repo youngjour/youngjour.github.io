@@ -4,6 +4,9 @@
 # optional sub-bullet `detail_label: detail`. The llms.txt entry uses the
 # same data but with a more compact form (`detail.llms` override when the
 # hand-curated llms version differs from the English site text).
+#
+# `start_year` (optional, int): first year of the program. CV-only — the CV
+# renders `start_year – year`; About page and llms.txt keep `year` alone.
 
 education:
   - id: snu-phd-arch
@@ -13,6 +16,7 @@ education:
     institution:
       ko: "서울대학교"
       en: "Seoul National University"
+    start_year: 2018
     year: 2022
     detail_label:
       ko: "연구 주제"
@@ -29,6 +33,7 @@ education:
     institution:
       ko: "서울대학교"
       en: "Seoul National University"
+    start_year: 2015
     year: 2017
     detail_label:
       ko: "논문"
@@ -45,4 +50,5 @@ education:
     institution:
       ko: "서울대학교"
       en: "Seoul National University"
+    start_year: 2008
     year: 2013
