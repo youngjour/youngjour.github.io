@@ -200,7 +200,7 @@
   ..education_list.map(e => (
     entry-header-args: (
       top-left: e.institution.at(lang),
-      top-right: str(e.year),
+      top-right: if "start_year" in e { str(e.start_year) + " – " + str(e.year) } else { str(e.year) },
       bottom-left: e.degree.at(lang),
       bottom-right: "",
     ),
